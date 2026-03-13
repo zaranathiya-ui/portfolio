@@ -1,0 +1,15 @@
+*{
+    /*background-color: #576aad;*/
+    font-family:Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: aqua;
+}
+#name{
+    font-family:monospace;
+    font-size: 60px;
+    color: #000080;
+}
+table{
+    width: 100%;
+}
